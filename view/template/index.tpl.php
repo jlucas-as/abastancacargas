@@ -284,7 +284,7 @@ require_once VIEW . 'common/navbar.tpl.php';
                                 </div>
                                 <div class="contact-text">
                                     <h5 class="mb-1">Nossa localização</h5>
-                                    <p><a href="https://maps.app.goo.gl/5vcRSSwMyg9rbRtk7" target="_blank">R. Francisco Leopoldo e Silva, 68 - Jardim Andaraí <br> São Paulo - SP, 02166-030</a></p>
+                                    <p><a href="https://maps.app.goo.gl/YYgWT8EEr3XvvHcn6" target="_blank">R. Sd. Arlindo Sardanha, 36 - Parque Novo Mundo, São Paulo - SP, 02176-010</a></p>
                                 </div>
                             </li>
                             <li class="d-flex pb-2">
@@ -312,7 +312,7 @@ require_once VIEW . 'common/navbar.tpl.php';
                             </li>
                         </ul>
                         <hr class="mt-2 mb-3">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.2045857364024!2d-46.58492100000001!3d-23.525143!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5f2f3ff051ad%3A0x5a0549137b8ba5c0!2sR.%20Francisco%20Leopoldo%20e%20Silva%2C%2068%20-%20Vila%20Maria%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2002166-030!5e0!3m2!1spt-BR!2sbr!4v1772734790499!5m2!1spt-BR!2sbr" width="100%" height="175" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4530.30536108165!2d-46.573671999999995!3d-23.51296!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5f71362d5e99%3A0x4d3f7b5c73a6783a!2sAbastan%C3%A7a%20Transporte%20de%20Cargas!5e1!3m2!1spt-BR!2sbr!4v1796155249473!5m2!1spt-BR!2sbr" width="100%" height="175" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                     </div>
                 </div>
             </div>
