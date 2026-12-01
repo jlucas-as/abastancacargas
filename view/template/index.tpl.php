@@ -6,7 +6,9 @@ require_once VIEW . 'common/navbar.tpl.php';
 <div class="main">
     <section id="pagina-inicial" class="pt-100 pb-50 hero-bg-shape <?= isMobile() ? 'mt-5' : '' ?>">
         <style>
-            .hero-bg-shape:before { background-image: url('<?= img('hero-bg.png') ?>'); }
+            .hero-bg-shape:before {
+                background-image: url('<?= img('hero-bg.png') ?>');
+            }
         </style>
         <div class="container">
             <div class="row align-items-center justify-content-lg-between justify-content-md-center justify-content-sm-center">
@@ -23,17 +25,17 @@ require_once VIEW . 'common/navbar.tpl.php';
                 </div>
 
                 <?php if (!isMobile()) { ?>
-                <div class="col-md-7 col-sm-9 col-lg-5">
-                    <div class="sign-up-form-wrap position-relative z-index shadow-lg rounded p-3 mt-5 w-100 gray-light-bg">
-                        <div class="sign-up-form-header text-center mb-4">
-                            <h4 class="mb-1">Faça uma cotação</h4>
+                    <div class="col-md-7 col-sm-9 col-lg-5">
+                        <div class="sign-up-form-wrap position-relative z-index shadow-lg rounded p-3 mt-5 w-100 gray-light-bg">
+                            <div class="sign-up-form-header text-center mb-4">
+                                <h4 class="mb-1">Faça uma cotação</h4>
+                            </div>
+                            <div class="message-box d-none">
+                                <div class="alert alert-danger"></div>
+                            </div>
+                            <?= includes('components.form-quotation') ?>
                         </div>
-                        <div class="message-box d-none">
-                            <div class="alert alert-danger"></div>
-                        </div>
-                        <?= includes('components.form-quotation') ?>
                     </div>
-                </div>
                 <?php } ?>
             </div>
         </div>
@@ -57,73 +59,73 @@ require_once VIEW . 'common/navbar.tpl.php';
                         </ul>
 
                         <div class="action-btns mt-4">
-                            <a href="#pagina-inicial" class="btn btn-brand-03 mr-3"<?= isMobile() ? 'style="padding: 8px 22.5px;"' : '' ?>>Solicitar cotação</a>
+                            <a href="#pagina-inicial" class="btn btn-brand-03 mr-3" <?= isMobile() ? 'style="padding: 8px 22.5px;"' : '' ?>>Solicitar cotação</a>
                             <a href="<?= LINK_WHATSAPP ?>" class="btn btn-outline-brand-03" <?= isMobile() ? 'style="padding: 8px 22.5px;"' : '' ?>>Chame no WhatsApp <i class="fab fa-whatsapp pl-2"></i></a>
                         </div>
                     </div>
                 </div>
                 <?php if (!isMobile()) { ?>
-                <div class="col-md-6 col-lg-6 img-sobre">
-                    <img src="<?= img('sobre-nos.jpg') ?>" class="img-fluid" alt="Sobre a <?= SITE_NAME ?>">
-                    <div class="item-icon video-promo-content zap">
-                        <a href="https://www.instagram.com/abastancacargas" class="text-center video-play-icon m-auto"><span class="fab fa-instagram"></span> </a>
+                    <div class="col-md-6 col-lg-6 img-sobre">
+                        <img src="<?= img('sobre-nos.jpg') ?>" class="img-fluid" alt="Sobre a <?= SITE_NAME ?>">
+                        <div class="item-icon video-promo-content zap">
+                            <a href="https://www.instagram.com/abastancacargas" class="text-center video-play-icon m-auto"><span class="fab fa-instagram"></span> </a>
+                        </div>
                     </div>
-                </div>
                 <?php } ?>
             </div>
         </div>
     </section>
 
     <section class="py-5 bg-light">
-    <div class="container">
-        <div class="text-center mb-5">
-            <h2 class="fw-bold">Missão, Visão e Valores</h2>
-            <p class="text-muted">Conheça os pilares que guiam a Abastança Cargas</p>
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Missão, Visão e Valores</h2>
+                <p class="text-muted">Conheça os pilares que guiam a Abastança Cargas</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Missão -->
+                <div class="col-md-4">
+                    <div class="p-4 h-100 shadow-sm bg-white rounded">
+                        <h4 class="fw-bold text-danger mb-3">Missão</h4>
+                        <p class="text-muted">
+                            Oferecer serviços de transporte com segurança, agilidade e responsabilidade,
+                            garantindo a satisfação dos clientes em cada entrega.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Visão -->
+                <div class="col-md-4">
+                    <div class="p-4 h-100 shadow-sm bg-white rounded">
+                        <h4 class="fw-bold text-danger mb-3">Visão</h4>
+                        <p class="text-muted">
+                            Ser reconhecida como uma transportadora confiável e eficiente,
+                            tornando-se referência na região pela qualidade e compromisso com prazos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Valores -->
+                <div class="col-md-4">
+                    <div class="p-4 h-100 shadow-sm bg-white rounded">
+                        <h4 class="fw-bold text-danger mb-3">Valores</h4>
+                        <ul class="list-unstyled text-muted mb-0">
+                            <li>• Compromisso com o cliente</li>
+                            <li>• Pontualidade</li>
+                            <li>• Segurança nas entregas</li>
+                            <li>• Transparência</li>
+                            <li>• Responsabilidade</li>
+                            <li>• Respeito</li>
+                            <li>• Melhoria contínua</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
         </div>
-
-        <div class="row g-4">
-
-            <!-- Missão -->
-            <div class="col-md-4">
-                <div class="p-4 h-100 shadow-sm bg-white rounded">
-                    <h4 class="fw-bold text-danger mb-3">Missão</h4>
-                    <p class="text-muted">
-                        Oferecer serviços de transporte com segurança, agilidade e responsabilidade,
-                        garantindo a satisfação dos clientes em cada entrega.
-                    </p>
-                </div>
-            </div>
-
-            <!-- Visão -->
-            <div class="col-md-4">
-                <div class="p-4 h-100 shadow-sm bg-white rounded">
-                    <h4 class="fw-bold text-danger mb-3">Visão</h4>
-                    <p class="text-muted">
-                        Ser reconhecida como uma transportadora confiável e eficiente,
-                        tornando-se referência na região pela qualidade e compromisso com prazos.
-                    </p>
-                </div>
-            </div>
-
-            <!-- Valores -->
-            <div class="col-md-4">
-                <div class="p-4 h-100 shadow-sm bg-white rounded">
-                    <h4 class="fw-bold text-danger mb-3">Valores</h4>
-                    <ul class="list-unstyled text-muted mb-0">
-                        <li>• Compromisso com o cliente</li>
-                        <li>• Pontualidade</li>
-                        <li>• Segurança nas entregas</li>
-                        <li>• Transparência</li>
-                        <li>• Responsabilidade</li>
-                        <li>• Respeito</li>
-                        <li>• Melhoria contínua</li>
-                    </ul>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</section>
+    </section>
 
     <section id="servicos" class="position-relative overflow-hidden ptb-100">
         <div class="mask-65" <?= isMobile() ? 'style="bottom:5%;"' : '' ?>></div>
@@ -229,9 +231,10 @@ require_once VIEW . 'common/navbar.tpl.php';
             </div>
         </div>
     </section>
-
+    
+    <?php /*
     <section id="contato" class="contact-us-section pt-5 <?= isMobile() ? 'mb-2' : 'pb-5 mb-5' ?>">
-        <div class="container">            
+        <div class="container">
             <div class="row justify-content-around">
                 <div class="col-md-9 col-lg-8">
                     <div class="section-heading text-center mb-5">
@@ -239,7 +242,7 @@ require_once VIEW . 'common/navbar.tpl.php';
                         <p>Chame a qualquer momento, nos esforçamos para responder a todos o mais rápido possível.</p>
                     </div>
                 </div>
-                
+
                 <div class="col-md-12 col-lg-5 mb-5 mb-md-5 mb-sm-5 mb-lg-0">
                     <div class="contact-us-form gray-light-bg rounded p-4">
                         <h4>Deseja falar com a gente?</h4>
@@ -284,7 +287,7 @@ require_once VIEW . 'common/navbar.tpl.php';
                                 </div>
                                 <div class="contact-text">
                                     <h5 class="mb-1">Nossa localização</h5>
-                                    <p><a href="https://maps.app.goo.gl/YYgWT8EEr3XvvHcn6" target="_blank">R. Sd. Arlindo Sardanha, 36 - Parque Novo Mundo, São Paulo - SP, 02176-010</a></p>
+                                    <p><a href="" target="_blank">R. Sd. Arlindo Sardanha, 36 - Parque Novo Mundo, São Paulo - SP, 02176-010</a></p>
                                 </div>
                             </li>
                             <li class="d-flex pb-2">
@@ -312,7 +315,119 @@ require_once VIEW . 'common/navbar.tpl.php';
                             </li>
                         </ul>
                         <hr class="mt-2 mb-3">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4530.30536108165!2d-46.573671999999995!3d-23.51296!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5f71362d5e99%3A0x4d3f7b5c73a6783a!2sAbastan%C3%A7a%20Transporte%20de%20Cargas!5e1!3m2!1spt-BR!2sbr!4v1796155249473!5m2!1spt-BR!2sbr" width="100%" height="175" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        <iframe src="" width="100%" height="175" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    */ ?>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <section class="contact-section" id="contato">
+        <div class="container">
+
+            <!-- Cabeçalho -->
+            <div class="contact-heading text-center">
+                <span class="contact-subtitle">FALE CONOSCO</span>
+
+                <h2>Como podemos ajudar sua empresa?</h2>
+
+                <p>
+                    Nossa equipe está pronta para oferecer as melhores
+                    soluções em transporte de cargas.
+                </p>
+            </div>
+
+            <div class="row">
+
+                <!-- Formulário -->
+                <div class="col-lg-7 d-flex mb-4">                        
+                    <div class="contact-map w-100">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4530.30536108165!2d-46.573671999999995!3d-23.51296!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5f71362d5e99%3A0x4d3f7b5c73a6783a!2sAbastan%C3%A7a%20Transporte%20de%20Cargas!5e1!3m2!1spt-BR!2sbr!4v1796155249473!5m2!1spt-BR!2sbr"
+                            width="100%"
+                            height="627"
+                            style="border:0;"
+                            loading="lazy"
+                            title="Localização da Abastança Cargas"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Informações de contato -->
+                <div class="col-lg-5 d-flex mb-4">
+                    <div class="contact-info-card w-100">
+
+                        <h3>Canais de atendimento</h3>
+
+                        <p class="contact-description">Fale diretamente com nossa equipe.</p>
+
+                        <!-- WhatsApp -->
+                        <div class="contact-item">
+
+                            <div class="contact-icon">
+                                <i class="bi bi-whatsapp"></i>
+                            </div>
+
+                            <div class="contact-details">
+                                <h4>WhatsApp comercial</h4>
+                                <a href="<?= LINK_WHATSAPP ?>" target="_blank" rel="noopener"><?= WHATSAPP ?></a>
+                                <a href="<?= LINK_WHATSAPP2 ?>" target="_blank" rel="noopener"><?= WHATSAPP2 ?></a>
+                            </div>
+                        </div>
+
+                        <!-- E-mails -->
+                        <div class="contact-item">
+
+                            <div class="contact-icon">
+                                <i class="bi bi-envelope"></i>
+                            </div>
+
+                            <div class="contact-details">
+
+                                <h4>Departamento comercial</h4>
+
+                                <a href="<?= LINK_EMAIL ?>"><?= EMAIL ?></a>
+
+                                <a href="mailto:comercial2@abastancacargas.com.br">
+                                    comercial2@abastancacargas.com.br
+                                </a>
+
+                                <h4 class="mt-3">Departamento financeiro</h4>
+
+                                <a href="mailto:financeiro@abastancacargas.com.br">
+                                    financeiro@abastancacargas.com.br
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Endereço -->
+                        <div class="contact-item">
+
+                            <div class="contact-icon">
+                                <i class="bi bi-geo-alt"></i>
+                            </div>
+
+                            <div class="contact-details">
+
+                                <h4>Nossa localização</h4>
+
+                                <p>
+                                    Rua Soldado Arlindo Sardanha, 36<br>
+                                    Parque Novo Mundo, São Paulo - SP<br>
+                                    CEP: 02176-010
+                                </p>
+
+                                <a class="contact-location-link" href="https://maps.app.goo.gl/YYgWT8EEr3XvvHcn6" target="_blank" rel="noopener">Como chegar<i class="bi bi-arrow-up-right"></i></a>
+                            </div>
+
+                        </div>
+
                     </div>
                 </div>
             </div>

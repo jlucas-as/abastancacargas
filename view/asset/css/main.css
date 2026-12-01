@@ -31769,3 +31769,286 @@ a.text-dark:focus {
   70% { box-shadow: 0 0 0 25px #0000 }
   to {box-shadow: 0 0 #0000 }
 }
+
+
+
+.contact-section {
+    --contact-primary: #ef1018;
+    --contact-dark: #142b43;
+    --contact-muted: #718096;
+
+    padding: 80px 0;
+    background: #f6f8fa;
+}
+
+/* Cabeçalho */
+
+.contact-heading {
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.contact-subtitle {
+    display: inline-block;
+    color: var(--contact-primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.contact-heading h2 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--contact-dark);
+    margin-bottom: 15px;
+}
+
+.contact-heading p {
+    font-size: 16px;
+    color: var(--contact-muted);
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* Cards */
+
+.contact-form-card,
+.contact-info-card {
+    padding: 35px;
+    border-radius: 14px;
+}
+
+.contact-form-card {
+    background: #fff;
+    border: 1px solid #e6eaf0;
+    box-shadow: 0 8px 30px rgba(20, 43, 67, 0.04);
+}
+
+.contact-section h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.contact-form-card h3 {
+    color: var(--contact-dark);
+}
+
+.contact-description {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--contact-muted);
+    margin-bottom: 28px;
+}
+
+/* Campos do formulário */
+
+.contact-form-card label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--contact-dark);
+    margin-bottom: 8px;
+}
+
+.contact-form-card .form-control {
+    height: 50px;
+    padding: 12px 15px;
+    border: 1px solid #dfe5ec;
+    border-radius: 7px;
+    background: #fafbfd;
+    font-size: 14px;
+    color: var(--contact-dark);
+    transition: all 0.2s ease;
+}
+
+.contact-form-card .form-control:focus {
+    background: #fff;
+    border-color: var(--contact-primary);
+    box-shadow: 0 0 0 3px rgba(239, 16, 24, 0.08);
+}
+
+.contact-form-card .form-control::placeholder {
+    color: #929eac;
+}
+
+.contact-form-card textarea.form-control {
+    height: auto;
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* Botão */
+
+.contact-submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 50px;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 7px;
+    background: var(--contact-primary);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.contact-submit:hover {
+    background: #cc1017;
+    color: #fff;
+}
+
+.contact-submit:focus-visible {
+    outline: 3px solid #142b43;
+    outline-offset: 3px;
+}
+
+/* Painel de atendimento */
+
+.contact-info-card {
+    background: var(--contact-dark);
+    color: #fff;
+}
+
+.contact-info-card h3 {
+    color: #fff;
+}
+
+.contact-info-card .contact-description {
+    color: #b5c4d4;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 22px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.09);
+    color: #fff;
+    font-size: 20px;
+}
+
+.contact-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.contact-details h4 {
+    font-size: 12px;
+    font-weight: 600;
+    color: #b5c4d4;
+    margin-bottom: 8px;
+}
+
+.contact-details a,
+.contact-details p {
+    display: block;
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.8;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    margin-bottom: 2px;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
+
+.contact-details .contact-location-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+/* Google Maps */
+
+.contact-map {
+    overflow: hidden;
+    border: 1px solid #e1e6ec;
+    border-radius: 14px;
+    background: #fff;
+}
+
+.contact-map iframe {
+    display: block;
+    width: 100%;
+}
+
+/* Responsividade */
+
+@media (max-width: 991px) {
+    .contact-section {
+        padding: 60px 0;
+    }
+
+    .contact-heading h2 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 575px) {
+    .contact-section {
+        padding: 45px 0;
+    }
+
+    .contact-heading {
+        margin-bottom: 30px;
+    }
+
+    .contact-heading h2 {
+        font-size: 26px;
+    }
+
+    .contact-form-card,
+    .contact-info-card {
+        padding: 22px;
+        border-radius: 10px;
+    }
+
+    .contact-section h3 {
+        font-size: 21px;
+    }
+
+    .contact-item {
+        gap: 12px;
+    }
+
+    .contact-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 17px;
+    }
+
+    .contact-details a {
+        font-size: 13px;
+    }
+
+    .contact-map iframe {
+        height: 220px;
+    }
+}
